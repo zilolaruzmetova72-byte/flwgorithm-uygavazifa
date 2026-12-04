@@ -1,0 +1,2 @@
+# flwgorithm-uygavazifa
+amaliy topshiriqlari
